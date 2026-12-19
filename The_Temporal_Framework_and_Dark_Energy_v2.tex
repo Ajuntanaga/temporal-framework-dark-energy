@@ -1,0 +1,417 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo,amsmath,amssymb,booktabs,longtable}
+\usepackage[margin=1in]{geometry}
+\usepackage{microtype,xcolor}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,citecolor=teal]{hyperref}
+\setlength{\parskip}{4pt}
+\emergencystretch=3em
+\newcommand{\dd}{\mathrm d}
+\title{The Temporal Framework and Dark Energy\\[5pt]\large Second edition: conservation, temporal densities, and dynamical tests}
+\author{Anthony M. Vargas}
+\date{December 14, 2026}
+\begin{document}\maketitle
+
+\begin{abstract}
+The temporal-density proposal is reconstructed using the continuity and Friedmann equations. A homogeneous, separately conserved component with mass density $\rho=A t^{-n}$ has equation of state $w=-1+n/(3Ht)$, where $t$ is cosmic proper time. For $n=3$ this gives $w=1/2$ in a matter-era background and $w=0$ when $Ht=1$; the density power alone does not explain accelerated expansion. The proposed pressure $-\partial_t\rho$ and additive correction to $H$ have incompatible dimensions and are replaced. A flat universe dominated by the $t^{-3}$ component admits an exact solution with finite asymptotic scale factor, exposing a stronger limitation of the ansatz. A canonical scalar reconstruction is derived and tested: the inverse-cubic trajectory is a homogeneous separatrix rather than a future attractor. The original fine-structure polynomial supplies a separate coefficient-elimination test linking present clock drift and historical values; a cancellation of today's drift does not remove that constraint. No resolution of the Hubble tension or Cold Spot is claimed by this revision.
+\end{abstract}
+\tableofcontents
+\section{Time variables and the physical question}
+The original 137-page paper combines relativistic clock ratios, three temporal coordinates, and a cosmic density proportional to inverse time cubed. These constructions require different physical definitions. Spatial light-time $s_i=x_i/c$ describes position. Proper time $\tau_p$ labels a worldline. Cosmic time $t$ in the FLRW metric is proper time for comoving observers. For those observers $\dd t/\dd\tau_p=1$; an arbitrary lapse from reparameterizing $t$ is not a new cosmic energy source.
+
+For a monotone clock $t=t(u)$, $a_c=\dd t/\dd u$ gives $\partial_t=a_c^{-1}\partial_u$ and $\partial_t^2=a_c^{-2}[\partial_u^2-(a_c'/a_c)\partial_u]$. The scale factor below is written $a_{\rm F}$ to distinguish it from this clock Jacobian. These factors must transform the entire cosmological equation, not just one chosen term.
+
+\section{A dimensionally complete cosmological model}
+Let $\rho$ denote mass density, so energy density is $\epsilon=\rho c^2$ and pressure has the same units as $\epsilon$. For each separately conserved homogeneous component,
+\begin{equation}
+ \dot\rho+3H\left(\rho+\frac p{c^2}\right)=0,\qquad
+ w=\frac p{\rho c^2},\qquad H=\frac{\dot a_{\rm F}}{a_{\rm F}}.
+ \label{eq:continuity}
+\end{equation}
+With $a_{\rm F}$ a length and normalized curvature $k=0,\pm1$,
+\begin{align}
+ H^2&=\frac{8\pi G}{3}\sum_i\rho_i+\frac{\Lambda c^2}{3}-\frac{kc^2}{a_{\rm F}^2},\\
+ \frac{\ddot a_{\rm F}}{a_{\rm F}}&=-\frac{4\pi G}{3}\sum_i\rho_i(1+3w_i)+\frac{\Lambda c^2}{3}.
+\end{align}
+A constant-density component with $w=-1$ can replace the explicit $\Lambda$ term; it must not be counted twice. These are the standard dynamics~\cite{pdg}. Any modified version needs a stated field equation and conservation rule.
+
+\section{What the inverse-power density actually predicts}
+Insert the trial family $\rho_T=A t^{-n}$ into continuity. For $H\ne0$, $\rho_T>0$,
+\begin{equation}
+ p_T=\rho_Tc^2\left(-1+\frac n{3Ht}\right),\qquad
+ w_T=-1+\frac n{3Ht}.
+ \label{eq:w}
+\end{equation}
+The normalization has units $[A]=\mathrm{kg\,m^{-3}\,s^n}$. For the original values $t_0=4.355\times10^{17}$ s and $\rho_{T0}=7.36\times10^{-27}\,\mathrm{kg\,m^{-3}}$, $A=\rho_{T0}t_0^3=6.079\times10^{26}\,\mathrm{kg\,s^3\,m^{-3}}$. This is calibration to a chosen present density; it does not predict that density.
+
+For $n=3$, $w_T=-1+1/(Ht)$. At $Ht=2/3$, $w_T=1/2$; at $Ht=1$, $w_T=0$; at $Ht=3/2$, $w_T=-1/3$. The component contributes negative active gravitational density only when $Ht>3/2$. Acceleration of the whole universe additionally depends on every other component and curvature through the solution. At a specified illustrative $H=70$ km/s/Mpc and the quoted age, $Ht\simeq0.988$, so $w_T\simeq0.012$, far from a vacuum-like pressure.
+
+A variable effective exponent must be defined by $n_{\rm eff}=-\dd\ln\rho_T/\dd\ln t$. Its density is
+\begin{equation}
+ \rho_T(t)=\rho_T(t_0)\exp\left[-\int_{t_0}^t n_{\rm eff}(u)\frac{\dd u}{u}\right].
+\end{equation}
+Simply writing $t^{-n(t)}$ introduces extra logarithmic derivatives. If temporal volume $V_T$ is postulated with $\rho_T\propto V_T^{-1}$, then $n_{\rm eff}=\dd\ln V_T/\dd\ln t$. A static volume gives $w=-1$, but does not supply the volume's physical origin or its normalization. Atomic constancy does not uniquely force a cosmological volume to be static without an explicit coupling.
+
+\section{An exact solution and a substantive constraint}
+Consider the restricted case of a flat, expanding universe containing only this separately conserved component, with $A>0$, no explicit $\Lambda$, and $n=3$. Friedmann fixes
+\begin{equation}
+ H=Ct^{-3/2},\quad C=\sqrt{8\pi GA/3},\qquad
+ \frac{a_{\rm F}(t)}{a_{\rm F}(t_*)}
+ =\exp\left[2C\left(t_*^{-1/2}-t^{-1/2}\right)\right].
+\end{equation}
+Here $C$ has units $\mathrm{s}^{1/2}$. Thus $Ht=C/\sqrt t$ decreases, and
+\begin{equation}
+ \frac{\ddot a_{\rm F}}{a_{\rm F}}=C t^{-3}(C-\tfrac32\sqrt t),\qquad
+ a_{\rm F}(\infty)=a_{\rm F}(t_*)e^{2C/\sqrt{t_*}}<\infty.
+\end{equation}
+The ansatz can accelerate at sufficiently early times in this idealized solution, then decelerates; it does not produce a permanent late-time de Sitter phase. For the calibrated $A$, $C^2\simeq3.399\times10^{17}$ s and the acceleration transition is $t=4C^2/9\simeq1.511\times10^{17}$ s. These are consequences of the trial density, not a fit to cosmic history.
+
+More generally, in the same flat single-component setup, $H=Ct^{-n/2}$ and $Ht=Ct^{1-n/2}$. For $n>2$, the future expansion factor is finite; for $n=2$, $a_{\rm F}\propto t^C$ with constant $w=-1+2/(3C)$; for $n<2$, $Ht$ grows and the positive-$n$ component approaches $w=-1$ at late time. This divides the trial family by physical behavior. It does not uniquely select $n=3$.
+
+
+\subsection{The early-history consistency test}
+A density normalized today must also be checked in the past. If an ordinary radiation era were assumed, $H=1/(2t)$ and $\rho_r=3/(32\pi Gt^2)$. The proposed component would have
+\begin{equation}
+ \frac{\rho_T}{\rho_r}=\frac{32\pi GA}{3t}.
+\end{equation}
+For the stated normalization the numerator is about $1.36\times10^{18}$ s. At $t=1$ s the ratio would exceed $10^{18}$, contradicting the assumed radiation dominance. Likewise an assumed matter era has $\rho_m=1/(6\pi Gt^2)$ and $\rho_T/\rho_m=6\pi GA/t$. This is a consistency contradiction for an unsuppressed extension to early times, not a valid perturbative calculation in that regime. Any viable continuation needs a physically specified onset, exchange term, or different early-time law, then a recomputed expansion and perturbation history. Adding a switch solely to avoid the contradiction does not establish its cause or predictive success.
+
+\section{Redshift and the Cold Spot}
+Redshift is $1+z=a_{\rm F}(t_0)/a_{\rm F}(t)$, so the time-to-redshift relation must be obtained from the same dynamics. In a matter-dominated background, $t\propto a_{\rm F}^{3/2}$, and $t^{-3}\propto(1+z)^{9/2}$, not $(1+z)^3$. That background approximation cannot remain valid when the new component dominates.
+
+The first edition's ISW/Cold Spot amplitude was adjusted with a chosen coefficient. A physical ISW calculation requires the evolution of metric potentials along the photon path, together with a specified density profile and cosmological perturbation model. An amplitude proportional to a difference of inverse cubes of times is insufficient. A coefficient calibrated to a selected spot cannot independently predict that same spot. The compendium's retained illustrations are labelled conditional toy calculations, with no claimed solution to the Hubble tension.
+
+
+\section{Writing the cosmology in proper and coordinate seconds}
+The earlier sections use $t$ as cosmic proper time. In this section rename that physical clock $\tau$ and reserve $t$ for an arbitrary coordinate, with $N=d\tau/dt>0$ and $H_t=a_{{\rm F},t}/a_{\rm F}=NH_\tau$. The original ansatz is $\rho=A\tau^{-n}$. Its derivative is $\rho_t=-nN\rho/\tau$. Continuity and Friedmann become
+\begin{align}
+ \rho_t+3H_t(\rho+p/c^2)&=0,\\
+ (H_t/N)^2&=\frac{8\pi G}{3}\rho_{\rm total}+\frac{\Lambda c^2}{3}
+             -\frac{kc^2}{a_{\rm F}^2},\\
+ w&=-1+\frac{nN}{3H_t\tau}=-1+\frac{n}{3H_\tau\tau}.
+\end{align}
+The curvature term uses the usual FLRW convention for $k/a_{\rm F}^2$. If $\rho_{\rm total}$ already includes vacuum density, do not count that density again as $\Lambda$. The apparent coordinate exponent is $n_t=-d\ln\rho/d\ln t=ntN/\tau$, and $n_t/(H_tt)=n/(H_\tau\tau)$. Replacing $A\tau^{-n}$ by $At^{-n}$ after a nonlinear clock change would specify a different physical density history.
+The acceleration conversion follows by differentiating $a_{{\rm F},t}=Na_{{\rm F},\tau}$:
+\[
+ \frac{a_{{\rm F},\tau\tau}}{a_{\rm F}}=
+ \frac{a_{{\rm F},tt}-(N_t/N)a_{{\rm F},t}}{N^2a_{\rm F}}.
+\]
+For example $\tau=t_0(t/t_0)^2$ turns the decelerating matter solution $a_{\rm F}\propto\tau^{2/3}$ into $a_{\rm F}\propto t^{4/3}$, whose raw coordinate second derivative is positive. The lapse term restores negative proper acceleration. This prevents a coordinate choice from being mistaken for dark energy.
+
+\section{A dynamical temporal field with seconds retained}
+Use a dimensionless homogeneous canonical field $\chi$ and a potential $U(\chi)$ measured in s$^{-2}$. This is a rescaling of the canonical scalar, not a new field theory. Define its SI mass density and pressure by
+\begin{align}
+ 8\pi G\rho&=\tfrac12\chi_\tau^2+U,&
+ 8\pi Gp/c^2&=\tfrac12\chi_\tau^2-U,\\
+ H_\tau^2&=\tfrac13(\tfrac12\chi_\tau^2+U),&
+ \chi_{\tau\tau}+3H_\tau\chi_\tau+U_{,\chi}&=0.
+\end{align}
+Here proper cosmic time $\tau$ is in seconds; the flat Friedmann equation assumes this scalar alone. For $\rho=A\tau^{-n}$ continuity requires
+\[
+ \chi_\tau^2=\frac{8\pi G n\rho}{3H_\tau\tau},\qquad
+ U=8\pi G\rho\left(1-\frac{n}{6H_\tau\tau}\right).
+\]
+A negative $n$ with $H_\tau,\tau,\rho>0$ would require a negative canonical kinetic term. For the original $n=3$, set $C^2=8\pi GA/3$; $[C]=\mathrm{s}^{1/2}$ and $H_\tau=C\tau^{-3/2}$. Step by step,
+\begin{align}
+ \chi_\tau^2&=3C\tau^{-5/2},\\
+ \chi_\tau&=\sqrt{3C}\tau^{-5/4},\\
+ \chi&=\chi_\infty-4\sqrt{3C}\tau^{-1/4},\\
+ u&=\frac{\chi_\infty-\chi}{4\sqrt{3C}}=\tau^{-1/4},\\
+ U(\chi)&=3C^2u^{12}-\frac{3C}{2}u^{10}.
+\end{align}
+Both terms of $U$ have units s$^{-2}$; $u$ has units s$^{-1/4}$, whereas $\chi$ is dimensionless. The increasing branch was chosen; reflection gives the other branch. Direct differentiation, using $du/d\chi=-1/(4\sqrt{3C})$, yields
+\begin{align}
+ \chi_{\tau\tau}&=-\tfrac54\sqrt{3C}\tau^{-9/4},\\
+ 3H_\tau\chi_\tau&=3C\sqrt{3C}\tau^{-11/4},\\
+ U_{,\chi}&=-3C\sqrt{3C}\tau^{-11/4}
+       +\tfrac54\sqrt{3C}\tau^{-9/4}.
+\end{align}
+The three terms cancel. Independently $\chi_\tau^2/2+U=3C^2\tau^{-3}=8\pi G\rho$ checks Friedmann. The field domain is $\tau>0$, $\chi<\chi_\infty$. The potential becomes negative at $\tau>4C^2$; a restriction $U\ge0$ would exclude the full future trajectory.
+For arbitrary coordinate seconds, substitute $\chi_\tau=\chi_t/N$ and $H_\tau=H_t/N$ and multiply by $N^2$:
+\[
+ \boxed{\chi_{tt}-\frac{N_t}{N}\chi_t+3H_t\chi_t+N^2U_{,\chi}=0.}
+\]
+The derivative correction and the $N^2$ potential factor are both necessary. The exact potential closes the original density dynamics but inherits $w=-1+1/(H_\tau\tau)$, about $+0.132$ at the stated present normalization. It does not cure the failure to explain late acceleration. The powers 12 and 10 follow from the specified cubic history; no new fundamental potential is inferred. Its homogeneous stability can now be tested rather than left unspecified.
+
+\subsection{The reconstructed trajectory is a separatrix}
+Compare solutions at the same field value, using the Hamilton--Jacobi description of canonical scalar cosmology~\cite{kinney}. Raychaudhuri and the chain rule give
+\[
+ H_{\tau,\tau}=-\tfrac12\chi_\tau^2,
+ \qquad H_{\tau,\chi}=-\tfrac12\chi_\tau,
+ \qquad U=3H_\tau^2-2H_{\tau,\chi}^2.
+\]
+In this subsection write $H=H_\tau$ for readability. Holding the potential fixed and linearizing the last equation yields
+\[
+ 6H_0\delta H-4H_{0,\chi}\delta H_{,\chi}=0,
+ \qquad \frac{\dd\ln|\delta H|}{\dd\chi}
+       =\frac{3H_0}{2H_{0,\chi}}.
+\]
+Since $\chi_\tau=-2H_{0,\chi}$, this implies $\dd\ln|\delta H|/\dd\tau=-3H_0$ and hence
+\begin{equation}
+ \boxed{\delta H(\chi)=\delta H(\chi_*)
+       [a_{\rm F}(\chi)/a_{\rm F}(\chi_*)]^{-3}.}
+ \label{eq:hj-damping}
+\end{equation}
+This is a physical change of expansion rate at fixed field, with the velocity adjusted to satisfy Friedmann. A shift of proper-time origin along the same trajectory is not this perturbation.
+
+For the reconstructed cubic history $H_0=Cu^6$ and
+$a_{\rm F}(u)/a_{\rm F}(u_*)=\exp[2C(u_*^2-u^2)]$. Thus
+\[
+ \delta H(u)=\delta H(u_*)e^{6C(u^2-u_*^2)}.
+\]
+The absolute perturbation experiences only finite damping as $u\to0$, whereas $H_0\to0$; its fractional size grows without bound. The background's endpoint requires a cancellation:
+\[
+ \tfrac12\chi_\tau^2=\tfrac32Cu^{10},\qquad
+ U=-\tfrac32Cu^{10}+3C^2u^{12},\qquad 3H_0^2=3C^2u^{12}.
+\]
+Small changes of initial expansion therefore need not preserve the endpoint. This is a failure of late-time attraction within this particular scalar closure, not an instability theorem for every temporal model.
+
+To check the nonlinear outcome without subtracting nearly canceling energies, define dimensionless $q=\sqrt C\,u$, $h=C^2H$, $\theta=\tau/C^2$, and $V=C^4U=3q^{12}-3q^{10}/2$. On the increasing-field branch,
+\begin{align}
+ v^2&=(\dd\chi/\dd\theta)^2=6h^2-2V,\\
+ \frac{\dd h}{\dd q}&=\sqrt{12v^2},&
+ \frac{\dd\theta}{\dd q}&=-\frac{4\sqrt3}{\sqrt{v^2}},&
+ \frac{\dd\ln a_{\rm F}}{\dd q}&=h\frac{\dd\theta}{\dd q}.
+\end{align}
+The exact solution is $h=q^6$, $\theta=q^{-4}$ and $a_{\rm F}/a_*=e^{2(1-q^2)}$ from $q_*=1$. Start instead with $h_*=1+\varepsilon$, maintaining the same potential and Friedmann constraint. Direct integration gives:
+\begin{center}
+\begin{tabular}{@{}rllr@{}}
+\toprule
+$\varepsilon$ & First endpoint & Endpoint value & $a_{\rm F}/a_*$\\
+\midrule
+$-10^{-4}$ & $H=0$ before hilltop & $q=0.0798931$ & 7.24845\\
+$-10^{-5}$ & $H=0$ before hilltop & $q=0.0541961$ & 7.32410\\
+$+10^{-5}$ & Hilltop $q=0$ crossed & $h=1.90202\times10^{-8}$ & 8.21501\\
+$+10^{-4}$ & Hilltop $q=0$ crossed & $h=1.63860\times10^{-7}$ & 8.72039\\
+\bottomrule
+\end{tabular}
+\end{center}
+At the negative-perturbation endpoint $\dd H/\dd\tau=-\chi_\tau^2/2<0$, so expansion turns into contraction. Positive perturbations reach the hilltop with nonzero velocity and expansion; the integration stops there and makes no claim about their ultimate future. The exact branch approaches the hilltop only at infinite proper time, with $a_{\rm F}/a_*=e^2$. It separates these outcomes. The linear invariant in Eq.~\eqref{eq:hj-damping} is checked only while the perturbation remains small; it is not extrapolated as a nonlinear solution. These are homogeneous, flat, scalar-only calculations, not tests of spatial perturbations or quantum stability.
+
+\subsection{Which inverse powers can attract in the same closure?}
+The same derivation gives a useful comparison without selecting a replacement exponent by hand. For $n>0$, $H_0=C\tau^{-n/2}$ is monotone and reconstructs a canonical field with $\chi_\tau^2=nC\tau^{-n/2-1}$. At fixed field, the fractional homogeneous perturbation obeys
+\[
+ \frac{\delta H}{H_0}\ \propto\ \tau^{n/2}a_{\rm F}^{-3}.
+\]
+For $n>2$, finite future expansion makes this ratio diverge. For $0<n<2$, $\ln a_{\rm F}\sim C\tau^{1-n/2}/(1-n/2)$, and the exponential damping dominates the power, so the ratio tends to zero at linear order. At $n=2$, $a_{\rm F}\propto\tau^C$ and the ratio is proportional to $\tau^{1-3C}$: it decays for $C>1/3$, grows for $C<1/3$, and is neutral at $C=1/3$. Here $C$ is dimensionless only for $n=2$. This classification identifies a precise obstacle for the cubic-density reconstruction. It does not establish empirical support for another exponent or a global nonlinear attractor theorem.
+
+\section{The original fine-structure polynomial: an independent prediction}
+The first edition, p.~82, proposes a second concrete temporal history,
+\begin{equation}
+ \alpha(\tau)=\alpha_*[1+\epsilon_2 x^2+\epsilon_3 x^3],
+ \qquad x=\tau/\tau_0,\qquad \tau_0=13.8\times10^9\ \mathrm{yr}.
+ \label{eq:alpha-original}
+\end{equation}
+Here $\tau$ is homogeneous cosmic proper age, with its origin fixed at the Big Bang; a year means $31\,557\,600$ proper seconds. $\alpha_*$ is the polynomial's constant term, not its present value. The stated $\epsilon_2\sim10^{-5}$ and $\epsilon_3\sim10^{-6}$ give a present fractional drift about $1.67\times10^{-15}\,\mathrm{yr}^{-1}$. The measured clock result used here is $(1.0\pm1.1)\times10^{-18}\,\mathrm{yr}^{-1}$~\cite{lange}. Opposite signs can cancel that drift, so the positive-coefficient failure alone does not dispose of the entire polynomial. The following calculation tests that remaining possibility using the paper's own functional form.
+
+\subsection{Eliminating the adjustable coefficients}
+Normalize to the actual present value and define the dimensionless lookback $\ell=1-x$:
+\begin{align}
+ \delta(\ell)&=\frac{\alpha(\tau)-\alpha(\tau_0)}{\alpha(\tau_0)},&
+ a&=\frac{\epsilon_2}{1+\epsilon_2+\epsilon_3},&
+ b&=\frac{\epsilon_3}{1+\epsilon_2+\epsilon_3},\\
+ d&=\tau_0(\partial_\tau\ln\alpha)_0=2a+3b.
+\end{align}
+These relations are exact, with no small-$\epsilon$ expansion. Expanding the two powers gives
+\begin{align}
+ \delta(\ell)
+ &=a(-2\ell+\ell^2)+b(-3\ell+3\ell^2-\ell^3)\\
+ &=dP(\ell)+bQ(\ell),\\
+ P(\ell)&=-\ell+\tfrac12\ell^2,&
+ Q(\ell)&=\ell^2(\tfrac32-\ell).
+\end{align}
+At any calibration epoch $0<\ell_O\le1$, $Q(\ell_O)>0$, so
+\[
+ b=\frac{\delta_O-dP(\ell_O)}{Q(\ell_O)},\qquad
+ a=\frac{d-3b}{2}.
+\]
+Every other epoch is therefore fixed:
+\begin{equation}
+ \boxed{\delta(\ell)=R(\ell)\delta_O+K(\ell)d,\qquad
+ R=\frac{Q(\ell)}{Q(\ell_O)},\quad K=P(\ell)-RP(\ell_O).}
+ \label{eq:alpha-closure}
+\end{equation}
+This is a coefficient-free consistency relation once a present drift and one historical value are specified. A third independent epoch tests the proposed shape. It is an algebraic consequence of the original ansatz, not a universal law or a claim that a nonzero change has been measured.
+
+The exact cancellation case $d=0$ is especially transparent: $a=-3b/2$ and
+\begin{equation}
+ \delta(\ell)=b\ell^2(\tfrac32-\ell)
+ =\tfrac b2(x-1)^2(2x+1).
+\end{equation}
+Thus hiding today's slope leaves a quadratic departure into the past with a specified cubic correction. It cannot make the recent historical change independently vanish while preserving an arbitrary distant change.
+
+\subsection{A numerical constraint with its assumptions exposed}
+For the Oklo epoch take $\ell_O=1.8/13.8=3/23$. Davis and Hamdan infer $|\delta_O|<1.1\times10^{-8}$ at their stated 95\% confidence level~\cite{oklo}. This bound is conditional on nuclear modeling and on the relation between changes in $\alpha$ and $X_q=m_q/\Lambda_{\rm QCD}$. Their resonance relation is
+\[
+ \Delta E=k_q\Delta X_q/X_{q0}+k_\alpha\delta_O.
+\]
+The adopted bound applies when the quark-mass contribution is absent or satisfies their noncancellation condition; it cannot be treated as an unconditional measurement of $\alpha$ alone. The present analysis also assumes laboratory and cosmic evolution sample the same homogeneous field, without environmental screening.
+
+Use the clock's two-standard-error interval $[-1.2,3.2]\times10^{-18}\,\mathrm{yr}^{-1}$. Together with the quoted Oklo interval it defines a rectangle in $(d,\delta_O)$, not a joint 95\% confidence region. Since Eq.~\eqref{eq:alpha-closure} is linear in these inputs, its exact maximum and minimum occur at the rectangle's corners. The following table gives those ranges in parts per million ($1\,\mathrm{ppm}=10^{-6}$). The final column repeats the calculation with the looser interval $[-0.9,1.2]\times10^{-7}$ from Damour and Dyson~\cite{damour}, applied at the same epoch solely as a sensitivity check.
+\begin{center}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+Illustrative $z$ & Proper age (Gyr) & $R$ & Conditional ppm & Looser ppm\\
+\midrule
+1 & 5.846 & 13.169 & $[-0.165,\ 0.198]$ & $[-1.205,\ 1.633]$\\
+2 & 3.273 & 18.409 & $[-0.232,\ 0.281]$ & $[-1.686,\ 2.287]$\\
+3 & 2.142 & 20.068 & $[-0.253,\ 0.307]$ & $[-1.839,\ 2.495]$\\
+4 & 1.537 & 20.719 & $[-0.262,\ 0.318]$ & $[-1.898,\ 2.576]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Only the redshift labels use a flat matter-plus-$\Lambda$ comparison with $H_0=67.4$ km/s/Mpc and $\Omega_m=0.315$; they are not a fit of the temporal-density cosmology. The proper-age relation itself requires no choice of $H(z)$. The analytic comparison age used is
+\[
+ \tau(z)=\frac{2}{3H_0\sqrt{1-\Omega_m}}
+ \operatorname{arsinh}\!\left[\sqrt{\frac{1-\Omega_m}{\Omega_m}}(1+z)^{-3/2}\right].
+\]
+For example, a $-10$ ppm change at the illustrative $z=3$ epoch, combined with zero present drift, would require $\delta_O=-4.983\times10^{-7}$, about $-0.498$ ppm. This lies outside both adopted Oklo ranges. Allowing the measured present slope range gives the table's bounds, so cancellation does not rescue the original order-$10^{-5}$ historical amplitude under these assumptions. The smaller polynomial family remains a testable hypothesis; these intervals do not establish a nonzero coefficient.
+
+\subsection{Proper seconds, coordinate seconds, and what can evade this test}
+With $N=\dd\tau/\dd t$, $\partial_t\ln\alpha=N\partial_\tau\ln\alpha$. A coordinate-rate bound must therefore be converted before use. Dimensionless ratios of $\alpha$ at specified events and Eq.~\eqref{eq:alpha-closure} in proper age do not change under relabeling the clock. Multiplying a proper year by $31\,557\,600$ and dividing its drift rate by the same factor leaves $d$ unchanged.
+
+The result assumes Eq.~\eqref{eq:alpha-original} holds over the interval with the stated origin. Moving the origin generally introduces a linear term; making the cubic a local Taylor approximation, allowing spatial variation or screening, or arranging nuclear-parameter cancellation changes the hypothesis and requires new physics and new tests. No such addition is inferred from a failed bound. The executable calculation checks exact rational identities, normalization, realizable interval corners, time-unit conversion, and sensitivity to the Oklo age. It supplies a reproducible conditional prediction from the framework, not an experimental validation or an asserted novelty theorem.
+
+
+\section{Solving the retained temporal field equation}
+The separate paper \emph{Temporal Field Equations: Worked Exact Solutions}, included in this volume, retains the original scalar Hessians with constant coefficients as
+\[
+ G_{ab}+\nabla_a\nabla_bf=S_{ab},\qquad
+ f=\alpha_2h_2(\Theta)+\alpha_3h_3(\Theta).
+\]
+Here $f$ is dimensionless, and spatial light-time coordinates and proper time have units of seconds. The original source needs a tensor definition and closure; $S=0$ is therefore an explicit zero-total-source specialization.
+
+In flat homogeneous cosmic proper time, direct calculation gives
+\[
+ \ddot f=-3H^2,\qquad 2\dot H+3H^2+H\dot f=0.
+\]
+The system has an exact quadrature. Eliminating $\dot f/H$ gives the conditional expansion discriminator
+\[
+ \boxed{j=q_{\rm dec}^2+\tfrac12q_{\rm dec}+2\ge31/16},
+ \quad q_{\rm dec}=-\frac{a\ddot a}{\dot a^2},\quad
+ j=\frac{a^2\dddot a}{\dot a^3}.
+\]
+A finite polynomial $f(\tau)$ of degree at least two cannot solve this spatially flat zero-source homogeneous sector. With a conserved nonzero source, $f=\lambda\tau^3$ instead permits $a\propto\tau^m$ with $m=1\pm\sqrt{5/3}$ and fixes the density and pressure. That calculation supplies required source terms, not their microscopic origin.
+
+An inhomogeneous null scalar admits a different exact solution:
+\[
+ \dd\sigma^2=-2\dd u\dd v+\dd x^2+\dd y^2+K\dd u^2,
+ \quad K=\tfrac12 f''(u)(x^2+y^2).
+\]
+For $f=c_0+c_1u+c_2u^2+c_3u^3$, transverse separation obeys $X''=(c_2+3c_3u)X$, explicitly solved by Airy functions. The null coordinate $u$ is not proper time; along a geodesic $u=k\tau+u_0$ supplies the conversion. This plane-wave construction is exact but not an isolated finite-energy source.
+
+The worked paper also derives an action completion,
+\[
+ I_Z=\int\sqrt{-g}\,e^{-f}[R+Z(\nabla f)^2-2U],\mathrm d^4x.
+\]
+For fixed $U=0$ and $Z<3/2$ it maps to the established Einstein--massless-scalar evolution problem. Its simplest $Z=1$ version predicts the unacceptable weak-field value $\gamma=0$ if matter couples minimally to this metric and the scalar is unscreened. Changing $Z$ modifies the field equation explicitly. The resulting weak plane-pulse velocity memory and static deflection parameter obey
+\[
+ \lim_{\varepsilon\to0}\frac{-4B}{\int(h_b')^2\mathrm du}
+ =3-2Z=\frac{1+\gamma}{1-\gamma}.
+\]
+This is a derived consistency test of the specified completion, with its source, coupling and detector assumptions stated in the worked paper. Neither empirical accuracy nor new-law priority has been established. The field solutions, source conservation checks, and coordinate/proper-time conversions now provide concrete equations on which to test those questions.
+
+\subsection{Finite-source evolution and a data comparison}
+The worked paper now evolves regular finite-energy spherical data in that completion, reconstructing its constraints at each time step. The numerical field converges at order $3.997$. For weak time-symmetric data the paired proper-clock excess obeys $D_{\rm even}/M\to1/(3-2Z)$. More generally it measures incoming energy: $D_{\rm even}=2M_{\rm in}/(3-2Z)+O(\varepsilon^4)$. Outgoing data can have nonzero energy and zero leading central response. These are conditional predictions of the declared coupling; paired scalar preparations and calibrated clock rates would be needed to measure them.
+
+The same spherical completion gives an exact initial-data discriminator. Write
+$\chi=\varepsilon F$, $\Pi=\varepsilon P$, $x=\varepsilon^2$ and
+\[
+ H=F_r^2+P^2,\qquad J(r)=\frac14\int_r^\infty\rho H(\rho)\,\mathrm d\rho.
+\]
+Here $r$ is areal radius divided by $c$, in seconds; $H$ has units
+$\mathrm{s}^{-2}$ and $J$ is dimensionless. Solving the constraints, rather
+than fitting a mass polynomial, gives the geometrical mass in seconds and
+central paired clock rate
+\[
+ M(x)=\frac12\int_0^\infty[1-e^{-xJ(r)}],\mathrm dr,\qquad
+ \sqrt{q_+q_-}=e^{-xJ(0)}.
+\]
+The rates $q_\pm=\mathrm d\tau_\pm/\mathrm dt$ refer to opposite scalar
+preparations with the stated Jordan matter coupling and an asymptotically
+normalized coordinate clock. For nontrivial data,
+$(-1)^{n+1}M^{(n)}(x)>0$ for every integer $n\ge1$. Thus every derivative
+has a predicted sign; an arbitrary amplitude-dependent mass fit need not
+satisfy this hierarchy.
+
+There is also a finite-data bound. If $H$ is supported in $[0,R]$ and
+$0\le H\le S$, set
+\[
+ E=8M'(0),\quad a=(3E/S)^{1/3},\quad
+ b=(R^3-3E/S)^{1/3},\qquad 0\le E\le SR^3/3.
+\]
+Then
+\[
+ \boxed{e^{-xSa^2/8}\le\sqrt{q_+q_-}
+ \le e^{-xS(R^2-b^2)/8}.}
+\]
+The worked paper proves the sharp bounds by placing the permitted density
+nearest to or farthest from the centre and supplies numerical checks.
+These are initial-slice predictions of the completed spherical problem.
+They do not apply to the homogeneous ansatz $\rho=A\tau^{-n}$ and do not
+constitute evidence for dark-energy phenomenology.
+
+The original zero-source homogeneous equations also give a closed expansion curve. Under a fixed retrospective Pantheon+ comparison, calibrating on 715 low-redshift light-curve rows and predicting the remaining 875 with the full covariance retained gives a conditional log-score difference of $-6.223$ against flat $\Lambda$CDM. The equal-parameter full-data minima are $\chi^2=1415.49$ and $1402.92$, respectively. Thus this specific source-free cosmological model loses that comparison. The following conserved-dust closure is tested separately, with its assumptions fixed before evaluating its BAO prediction. The worked paper records the data hashes, prior, covariance treatment, exact equations and reproduction scripts.
+
+
+
+\subsection{A closed dust branch and its independent-distance test}
+Retaining the same Hessian equation while specifying $S_{ab}=\rho u_a u_b$ and separately conserved geodesic dust gives, in proper seconds,
+\[
+ \dot p=\rho-3H^2,\quad \dot H=-\tfrac12(3H^2+Hp),\quad
+ \dot\rho=-3H\rho,\qquad p=\dot f.
+\]
+Define $r=p/H$, $\Omega=\rho/(3H^2)$, $L=\ln a$. Then
+\[
+ r_L=3(\Omega-1)+\tfrac12r(3+r),\quad \Omega_L=r\Omega,
+ \quad f-\ln\Omega=\mathrm{constant}.
+\]
+The matter fixed point $(r,\Omega)=(0,1)$ has a unique negative unstable branch, up to the expansion origin and overall scale. It evolves toward $(r_-,0)$, $r_-=(-3-\sqrt{33})/2$, and fixes
+\[
+ j=q_{\rm dec}^2+\tfrac12q_{\rm dec}+2-\tfrac32\Omega.
+\]
+This is a predictive matter closure of the retained equation: after choosing the present location on this orbit, $\Omega_0$ and $j_0$ are no longer independent parameters. It recovers an early matter-dominated expansion but ultimately reaches a finite-proper-time big rip.
+
+With the same supernova protocol, its conditional log-score difference against flat $\Lambda$CDM is $-0.273$, and its full-sample minimum is $\chi^2=1403.75$. At that fit it predicts $\Omega_0=0.33770$, $j_0=1.52471$. These are inferred predictions, not measured confirmations. Using the supernova posterior to predict the 13-entry DESI DR2 BAO vector, marginalizing a common distance scale $c/(H_0r_d)\in[10,50]$, gives a conditional log-score difference $-2.906$, or predictive density ratio $0.0547$. Jointly refitting yields $\chi^2=1423.11$ versus $1416.14$ for the comparator. Thus the dust closure improves substantially on the zero-source distance curve but does not win this cross-observable test. The worked paper supplies the derivations, covariance, priors, source links and executable calculations.
+
+\subsection{The density-growth obstruction and an explicit completion}
+A background distance fit is insufficient if density cannot grow. Linearizing the same raw equation, retaining separately conserved dust and all its temporal constraints, gives a four-component system for $(\Phi,\dot\Phi,\delta f,\delta\dot f)$. Repeated propagation of the density constraint supplies four independent algebraic rows. On the nontrivial matter-to-acceleration branch their determinant is nonzero in an early open interval for every finite nonzero comoving wave number. Uniqueness then forces all four perturbations, and the dust density and velocity perturbations, to vanish throughout the smooth background interval. The worked paper gives the components, exact determinant certificate, and analytic early-time sign. The exact matter-only solution is an exception and admits the usual growing density mode. Thus the accelerated raw dust branch cannot describe ordinary linear scalar structure formation, despite its plausible background distances.
+
+An action completion can change that constraint structure explicitly. Keeping the same $H(\tau)$ and $f(\tau)$ in $e^{-f}[R+Z(f)(\nabla f)^2-2U(f)]$ with minimally coupled dust reconstructs
+\[
+ Z=1+\frac{(\beta-1)\rho}{p^2},\quad
+ U=3H^2-\tfrac12(1+\beta)\rho+\tfrac12p^2-3Hp,
+ \qquad \beta=C e^f>0.
+\]
+These functions solve the background metric and scalar equations; they are not arbitrary fitted force terms. However, at the supernova-fit point their positive-energy coefficient $\kappa=3-2Z$ is bounded by $1.455$. For a light unscreened scalar on the same background this gives $\gamma<0.186$, incompatible with the quoted clock/radio test. For the normalization $\beta=\Omega$, an exact sign calculation also excludes a density-induced potential minimum throughout the reconstructed scalar range. This completion supplies a mathematically consistent evolution problem but has not supplied an observationally acceptable replacement. The raw density obstruction and the conditional local-gravity bound concern distinct equations and are not interchangeable.
+
+\subsection{Complete solutions and an exact pulse response}
+The worked field-equation companion now solves the spatially open raw zero-source equations using cosmic proper seconds. With $y=da/d\tau$ and $z=a\,df/d\tau$, its conformal-time system is
+\[y'=(1-y^2-yz)/2,\qquad z'=yz-3y^2+3.\]
+At a bounce $y=0$, the complete family has $z_*\le z_b\le-z_*$, where the stable-manifold boundary is numerically $z_*=-2.93223371472$. The proof characterizes this threshold implicitly; the displayed decimal is numerical. Interior ends have $a\sim C|\tau|^{1/5}$ and $f\sim25|\tau|^{8/5}/(8C^2)$; critical ends approach a Milne geometry. Curvature stays finite. This is a solution of the retained equation, although its effective source violates the null energy condition near the bounce.
+
+The asymptotic deceleration is $q\to4$, so the complete interior bounce does not provide late-time dark energy. A fixed-action reconstruction preserves this particular geometry but has a singular Einstein-frame end; a constant scalar rescaling does not supply a weakly coupled regular rescue. The companion also proves that a nonconstant timelike raw field forces spatially constant mean curvature and shear norm on its regular field slices. Under an explicit square-integrable shear condition on infinite-volume slices, the shear vanishes. Generic normalizable gravitational-wave perturbations therefore cannot simply be added to this background without changing the equation or its assumptions.
+
+\subsection{A static restriction from the original field equation}
+For $\dd\sigma^2=-e^{2\nu}\dd t^2+(1-2m/r)^{-1}\dd r^2+r^2\dd\Omega^2$ and $f=f(r)$, regular-center data imply $m=-4n^2r^5/5+O(r^7)$, $n=\nu''(0)/2$. The worked paper proves that $\dd(m/r)/\dd\ln r$ remains negative on every nonflat smooth center branch. It therefore cannot approach the asymptotically flat value $m/r\to0$. This rules out a smooth regular isolated static spherical zero-source configuration within this ansatz. A physical body requires a specified source and its conservation equations; replacing the result with an arbitrary reconstructed source would not solve that requirement.
+
+\section{Tests and the status of the search}
+A viable proposal must specify a covariant model, initial conditions, and parameters before fitting. One data subset may determine those parameters; separate distances, expansion-rate measurements, growth, and ISW observables must test them. Borrowing the CMB-inferred physical matter density from a baseline model is a conditional input, not a model-independent validation of the new early-universe history. The existing local cosmology analysis did not satisfy its preregistered support criterion; this revision does not relabel that result as positive evidence.
+
+The useful results here are the exact conservation mapping, finite expansion for $n>2$, the scalar trajectory's separatrix behavior, the linear attraction classification of inverse powers, and the fine-structure polynomial's cross-epoch relation. They constrain original framework hypotheses and supply conditional predictions. The numerical integrations test model dynamics; the clock and Oklo inputs constrain a polynomial under stated assumptions. Neither establishes a new physical law or a detected temporal-field effect. The project may pursue a physically specified temporal field, but new parameters must earn their role through held-out predictions.
+
+\section{Modern mathematics: what transfers}
+The accompanying framework revision develops the OpenAI slow-clock chain rule and the Anthropic zeta rank inequality. A change of clock must carry its derivative and source terms; it cannot remove the source or conservation constraints derived here. The black-hole gauge-theory and modular-bootstrap results have additional action and symmetry assumptions that this model does not satisfy. They are useful methodological references, not validation of this ansatz. The companion source crosswalk records these conditions and verification limits.
+
+\section{Revision record}
+This edition replaces $p=-\partial_t\rho$ (wrong units), the direct addition of density to $H$ (wrong units), the universal $t^{-3}\to(1+z)^3$ identification, and claims of an independently predicted Cold Spot amplitude. The original PDF remains intact. The bundle's scripts check normalization, equation-of-state values, continuity, the analytic scale factor, scalar reconstruction, fixed-field stability, and the fine-structure polynomial's coefficient elimination and conditional numerical bounds. The additional files are \texttt{check\_scalar\_separatrix.py} and \texttt{check\_alpha\_polynomial.py}, with machine-readable results in the bundle's data directory. The equation, numerical, and reference audits are recorded separately.
+\begin{thebibliography}{9}
+\bibitem{pdg} Particle Data Group, \emph{Cosmological Parameters}, 2025 review. \url{https://pdg.lbl.gov/2025/reviews/rpp2025-rev-cosmological-parameters.pdf}.
+\bibitem{kinney} W. H. Kinney, \emph{A Hamilton--Jacobi approach to non-slow-roll inflation}, Phys. Rev. D \textbf{56}, 2002--2009 (1997). \url{https://arxiv.org/abs/hep-ph/9702427}.
+\bibitem{lange} R. Lange et al., \emph{Improved limits for violations of local position invariance from atomic clock comparisons}, Phys. Rev. Lett. 126, 011102 (2021). \url{https://arxiv.org/abs/2010.06620}.
+\bibitem{oklo} E. D. Davis and L. Hamdan, \emph{Reappraisal of the limit on the variation in $\alpha$ implied by Oklo}, Phys. Rev. C 92, 014319 (2015), especially Eqs.~(1)--(3). \url{https://arxiv.org/abs/1503.06011}.
+\bibitem{damour} T. Damour and F. Dyson, \emph{The Oklo bound on the time variation of the fine-structure constant revisited}, Nucl. Phys. B480, 37--54 (1996). \url{https://arxiv.org/abs/hep-ph/9606486}.
+\bibitem{original} A. M. Vargas, \emph{The Temporal Framework and Dark Energy}, first edition, project source PDF, especially pp.~63--70 and 84--86.
+\end{thebibliography}
+
+\end{document}

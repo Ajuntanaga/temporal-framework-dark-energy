@@ -1,0 +1,22 @@
+{
+  "title": "The Temporal Framework and Dark Energy Second edition: conservation, temporal densities, and dynamical tests",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "The temporal-density proposal is reconstructed using the continuity and Friedmann equations. A homogeneous, separately conserved component with mass density \\rho=A t^{-n} has equation of state w=-1+n/(3Ht), where t is cosmic proper time. For n=3 this gives w=1/2 in a matter-era background and w=0 when Ht=1; the density power alone does not explain accelerated expansion. The proposed pressure -\\partial_t\\rho and additive correction to H have incompatible dimensions and are replaced. A flat universe dominated by the t^{-3} component admits an exact solution with finite asymptotic scale factor, exposing a stronger limitation of the ansatz. A canonical scalar reconstruction is derived and tested: the inverse-cubic trajectory is a homogeneous separatrix rather than a future attractor. The original fine-structure polynomial supplies a separate coefficient-elimination test linking present clock drift and historical values; a cancellation of today's drift does not remove that constraint. No resolution of the Hubble tension or Cold Spot is claimed by this revision.",
+  "creators": [
+    {
+      "name": "Anthony M. Vargas"
+    }
+  ],
+  "version": "2.0.0",
+  "publication_date": "2026-12-14",
+  "access_right": "open",
+  "license": "cc-by-nc-nd-4.0",
+  "keywords": [
+    "Temporal Framework",
+    "Chronowave Dynamics",
+    "proper time",
+    "coordinate time"
+  ],
+  "language": "eng"
+}
